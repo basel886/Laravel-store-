@@ -16,7 +16,6 @@ use Illuminate\Support\Facades\Route;
 |
 */
 
-// Dashboard Routes
 
 Route::get('products', [ProductController::class, 'index']);
 Route::get('products/create', [ProductController::class, 'create']);
@@ -32,6 +31,5 @@ Route::get('categories/edit/{id}', [CategoryController::class, 'edit']);
 Route::get('categories/delete/{id}', [CategoryController::class, 'destroy']);
 Route::patch('categories/update/{id}', [CategoryController::class, 'update']);
 
-// Front Page Routes
 
 Route::get('/', [FrontController::class, 'index']);
