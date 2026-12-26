@@ -55,13 +55,12 @@
   </div>
 
 
-  <!-- Marketing messaging and featurettes
-  ================================================== -->
-  <!-- Wrap the rest of the page in another container to center all the content. -->
+  
+  
 
   <div class="container marketing">
 
-    <!-- Three columns of text below the carousel -->
+    
     <div class="row">
       @forelse ($products as $product)
       <div class="col-lg-4">
@@ -71,14 +70,14 @@
         <p class="text-muted">{{ $product->category->name }}</p>
         <p>{{ $product->description }}</p>
         <p><a class="btn btn-secondary" href="#">عرض التفاصيل</a></p>
-      </div><!-- /.col-lg-4 -->
+      </div>
       @empty
         <p class="text-center text-muted">لا توجد منتجات حالياً.</p>
       @endforelse
-    </div><!-- /.row -->
+    </div>
 
 
-    <!-- START THE FEATURETTES -->
+    
 
     <hr class="featurette-divider">
 
@@ -121,9 +120,9 @@
 
     <hr class="featurette-divider">
 
-    <!-- /END THE FEATURETTES -->
+    
 
-  </div><!-- /.container -->
+  </div>
 
 
   

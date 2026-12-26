@@ -67,7 +67,7 @@
     </style>
 
     
-    <!-- Custom styles for this template -->
+    
     <link href="{{ asset('assets/dist/css/dashboard.rtl.css') }}" rel="stylesheet">
   </head>
   <body>

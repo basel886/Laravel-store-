@@ -66,7 +66,7 @@
     </style>
 
     
-    <!-- Custom styles for this template -->
+    
     <link href="{{ asset('assets/dist/css/carousel.rtl.css') }}" rel="stylesheet">
   </head>
   <body>
@@ -105,7 +105,7 @@
 
 </main>
 
-<!-- FOOTER -->
+
   <footer class="container">
     <p class="float-end"><a href="#">عد إلى الأعلى</a></p>
     <p>&copy; 2017–2022 Company, Inc. &middot; <a href="#">سياسة الخصوصية</a> &middot; <a href="#">شروط الاستخدام</a></p>

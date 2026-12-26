@@ -58,7 +58,6 @@ class CategoryResource extends Resource
             ->bulkActions([]);
     }
 
-    // لا يمكن حذف صنف يحتوي على منتجات
     public static function stopIfHasProducts($action, Category $record): void
     {
         if ($record->products()->exists()) {
